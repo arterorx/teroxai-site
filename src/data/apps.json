@@ -1327,5 +1327,226 @@
         }
       ]
     }
+  },
+  {
+    "slug": "vibe-coder",
+    "appId": "6819040142",
+    "bundleId": "com.artero.VibeCoder",
+    "order": 13,
+    "kind": "game",
+    "status": "live",
+    "platforms": [
+      "ios"
+    ],
+    "priceModel": "free-pro",
+    "site": null,
+    "privacy": "https://vibecodergame.kargorage.workers.dev/privacy.html",
+    "support": "https://vibecodergame.kargorage.workers.dev/support",
+    "store": {
+      "rating": null,
+      "ratingCount": 0,
+      "version": "1.0",
+      "price": 0,
+      "currency": "USD",
+      "fetchedAt": "2026-11-11"
+    },
+    "accent": "#E86A1C",
+    "en": {
+      "name": "Vibe Coder: AI Dev Simulator",
+      "subtitle": "",
+      "tagline": "Ship apps, catch bugs, get rich",
+      "priceLabel": "Free until your first win, then pay once",
+      "intro": "Vibe Coder is a pixel-art tycoon roguelite about a solo developer building a career one prompt at a time. You, a laptop and an AI that swears the code works: take freelance orders, ship apps, catch the bugs before your users do, and get rich or burn out trying.",
+      "features": [
+        {
+          "title": "Pick a prompt, ship it",
+          "text": "Prompt cards decide what you build. Careful prompts ship clean, quick hacks ship bugs."
+        },
+        {
+          "title": "Catch bugs before users do",
+          "text": "A quick mini-game between releases. Every bug you miss lands on your users."
+        },
+        {
+          "title": "Every choice sends a bill",
+          "text": "An investor wants a piece, prod goes down, a shady casino wants to sponsor your videos. Each event is a choice."
+        },
+        {
+          "title": "11 endings, 3 secret",
+          "text": "Get rich, sell out, burn out or find the hidden ones. Legacy points carry perks into your next career."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Vibe Coder free?",
+          "a": "It is free to play until your first win. After that, one purchase unlocks new careers and legacy perks. No ads and no subscriptions."
+        },
+        {
+          "q": "Does the game write real code?",
+          "a": "No. It is a game about the job, not a coding tool. No real code is written."
+        },
+        {
+          "q": "Which languages does it support?",
+          "a": "English and Russian."
+        },
+        {
+          "q": "Is there Game Center?",
+          "a": "Yes, with a leaderboard and achievements."
+        }
+      ]
+    },
+    "de": {
+      "name": "Vibe Coder: AI Dev Simulator",
+      "subtitle": "",
+      "tagline": "Apps veröffentlichen, Bugs fangen, reich werden",
+      "priceLabel": "Gratis bis zum ersten Sieg, dann einmal zahlen",
+      "intro": "Vibe Coder ist ein Tycoon-Roguelite in Pixel-Art über einen Solo-Entwickler, der seine Karriere Prompt für Prompt aufbaut. Du, ein Laptop und eine KI, die schwört, dass der Code läuft: Aufträge annehmen, Apps veröffentlichen, Bugs fangen, bevor es die Nutzer tun, und reich werden oder dabei ausbrennen.",
+      "features": [
+        {
+          "title": "Prompt wählen, veröffentlichen",
+          "text": "Prompt-Karten entscheiden, was du baust. Sorgfältige Prompts liefern sauber, schnelle Hacks liefern Bugs."
+        },
+        {
+          "title": "Bugs vor den Nutzern fangen",
+          "text": "Ein kurzes Minispiel zwischen den Releases. Jeder Bug, den du verpasst, landet bei deinen Nutzern."
+        },
+        {
+          "title": "Jede Entscheidung hat ihren Preis",
+          "text": "Ein Investor will einen Anteil, die Produktion fällt aus, ein dubioses Casino will deine Videos sponsern. Jedes Ereignis ist eine Wahl."
+        },
+        {
+          "title": "11 Enden, 3 davon geheim",
+          "text": "Reich werden, sich verkaufen, ausbrennen oder die versteckten finden. Vermächtnispunkte bringen Vorteile in die nächste Karriere."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ist Vibe Coder kostenlos?",
+          "a": "Bis zum ersten Sieg ist es kostenlos. Danach schaltet ein Kauf neue Karrieren und Vermächtnis-Vorteile frei. Keine Werbung, kein Abo."
+        },
+        {
+          "q": "Schreibt das Spiel echten Code?",
+          "a": "Nein. Es ist ein Spiel über den Beruf, kein Programmierwerkzeug. Echter Code entsteht nicht."
+        },
+        {
+          "q": "Welche Sprachen gibt es?",
+          "a": "Englisch und Russisch. Auf Deutsch gibt es das Spiel noch nicht."
+        },
+        {
+          "q": "Gibt es Game Center?",
+          "a": "Ja, mit Bestenliste und Erfolgen."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hump-yard",
+    "appId": "6822059551",
+    "bundleId": "com.artero.humpyard",
+    "order": 14,
+    "kind": "game",
+    "status": "live",
+    "platforms": [
+      "ios",
+      "ipados"
+    ],
+    "priceModel": "free-pro",
+    "site": null,
+    "privacy": "https://humpyard.pages.dev/privacy",
+    "support": "https://humpyard.pages.dev/support",
+    "store": {
+      "rating": null,
+      "ratingCount": 0,
+      "version": "1.0.1",
+      "price": 0,
+      "currency": "USD",
+      "fetchedAt": "2026-11-11"
+    },
+    "accent": "#D9442E",
+    "en": {
+      "name": "Hump Yard: Train Puzzle",
+      "subtitle": "",
+      "tagline": "Sort the night trains, one switch at a time",
+      "priceLabel": "First two depots free, one purchase for the rest",
+      "intro": "Hump Yard is a calm, turn-based logic puzzle in a night railway yard. Wagons roll down the hump on their own, one by one, and you tap the switches to send each one to the right track, until every train stands in the right order. Any move can be undone.",
+      "features": [
+        {
+          "title": "126 levels, 9 depots",
+          "text": "The night runs from 21:00 to dawn. Each depot brings a new idea: heavy wagons, a short spur, a turntable, spring switches, coupled pairs."
+        },
+        {
+          "title": "Undo anything",
+          "text": "If you reach a dead end, Undo takes you back to the last move that still works. New rules arrive on lesson levels."
+        },
+        {
+          "title": "A new train every day",
+          "text": "The Daily Train is a fresh puzzle each day, and the Night Shift is an endless timed mode with boosters."
+        },
+        {
+          "title": "9 trains to unlock",
+          "text": "From a ghost train and a winter express to a royal one. Game Center leaderboards, achievements and iCloud sync."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Hump Yard free?",
+          "a": "The first two depots, the Night Shift, the Daily Train and the garage are free. The Full Yard purchase opens depots 3 to 9."
+        },
+        {
+          "q": "Is it a timed game?",
+          "a": "The main levels are turn-based and calm, and you can undo any move. Only the Night Shift mode runs against the clock."
+        },
+        {
+          "q": "Which languages does it support?",
+          "a": "English, German, French and Spanish."
+        },
+        {
+          "q": "Does progress sync between devices?",
+          "a": "Yes, through iCloud."
+        }
+      ]
+    },
+    "de": {
+      "name": "Hump Yard: Train Puzzle",
+      "subtitle": "",
+      "tagline": "Nachtzüge sortieren, eine Weiche nach der anderen",
+      "priceLabel": "Erste zwei Depots gratis, ein Kauf für den Rest",
+      "intro": "Hump Yard ist ein ruhiges, rundenbasiertes Logikrätsel auf einem nächtlichen Rangierbahnhof. Die Wagen rollen von selbst den Ablaufberg hinunter, einer nach dem anderen, und du stellst die Weichen, damit jeder aufs richtige Gleis kommt, bis jeder Zug in der richtigen Reihenfolge steht. Jeder Zug lässt sich rückgängig machen.",
+      "features": [
+        {
+          "title": "126 Level, 9 Depots",
+          "text": "Die Nacht läuft von 21:00 bis zum Morgen. Jedes Depot bringt eine neue Idee: schwere Wagen, ein kurzes Stumpfgleis, eine Drehscheibe, Rückfallweichen, gekuppelte Paare."
+        },
+        {
+          "title": "Alles rückgängig",
+          "text": "Steckst du fest, bringt dich Rückgängig zum letzten Zug, der noch funktioniert. Neue Regeln kommen in Lernleveln."
+        },
+        {
+          "title": "Jeden Tag ein neuer Zug",
+          "text": "Der Tageszug ist jeden Tag ein frisches Rätsel, die Nachtschicht ein endloser Modus auf Zeit mit Boostern."
+        },
+        {
+          "title": "9 Züge zum Freischalten",
+          "text": "Vom Geisterzug und Winterexpress bis zum königlichen Zug. Game-Center-Bestenlisten, Erfolge und Sync über iCloud."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ist Hump Yard kostenlos?",
+          "a": "Die ersten zwei Depots, die Nachtschicht, der Tageszug und die Garage sind kostenlos. Der Kauf Full Yard öffnet die Depots 3 bis 9."
+        },
+        {
+          "q": "Läuft das Spiel auf Zeit?",
+          "a": "Die Hauptlevel sind ruhig und rundenbasiert, jeder Zug lässt sich rückgängig machen. Nur der Modus Nachtschicht läuft auf Zeit."
+        },
+        {
+          "q": "Welche Sprachen gibt es?",
+          "a": "Deutsch, Englisch, Französisch und Spanisch."
+        },
+        {
+          "q": "Wird der Fortschritt synchronisiert?",
+          "a": "Ja, über iCloud."
+        }
+      ]
+    }
   }
 ]

@@ -152,7 +152,12 @@ const robloxVisual = `
   </g>
   <text x="760" y="118" font-family="${SANS}" font-size="20" fill="#9a9aa2">12,700 VISITS IN FIVE DAYS</text>`;
 
+/* Monster: the final render as an image overlay, see `image` below. */
+const monsterVisual = `
+  <text x="760" y="118" font-family="${SANS}" font-size="20" fill="#9a9aa2">ONE PROMPT, 45 MINUTES</text>`;
+
 const covers = [
+  { id: 'monster', kicker: 'OPUS 5.5 VS FABLE 5.2', title: ['One horror monster', 'in 3D: Opus 5.5', 'vs Fable 5.2'], visual: monsterVisual, image: { file: 'scripts/cover-assets/monster.jpg', size: 330, left: 760, top: 140 } },
   { id: 'roblox', kicker: 'ROBLOX, 2026', title: ['How I made a', 'Roblox game with AI', 'in two days'], visual: robloxVisual, image: { file: 'scripts/cover-assets/roblox-icon.png', size: 230, left: 800, top: 150 } },
   { id: 'mac-sleep-timer', kicker: 'MY FIRST APP', title: ['No sleep timer on', 'my Mac, so I', 'built one'], visual: sleepVisual },
   { id: 'creative-assets', kicker: 'APP STORE CONNECT, 2026', title: ['App Store creative', 'assets: sizes, review', 'time and API upload'], visual: creativeVisual },

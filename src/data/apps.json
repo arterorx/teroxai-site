@@ -1548,5 +1548,122 @@
         }
       ]
     }
+  },
+  {
+    "slug": "mocapdial",
+    "appId": "6842046862",
+    "bundleId": "app.mocapdial.MocapDial",
+    "order": 15,
+    "status": "live",
+    "platforms": [
+      "macos"
+    ],
+    "priceModel": "free-pro",
+    "site": "https://mocapdial.app",
+    "privacy": "https://mocapdial.app/privacy/",
+    "support": "https://mocapdial.app/support/",
+    "store": {
+      "rating": null,
+      "ratingCount": 0,
+      "version": "1.0",
+      "price": 0,
+      "currency": "USD",
+      "fetchedAt": "2026-12-04"
+    },
+    "accent": "#F2A93B",
+    "en": {
+      "name": "MocapDial: AI Motion Capture",
+      "subtitle": "",
+      "tagline": "Turn a video into 3D animation for Blender",
+      "priceLabel": "Free to track and preview, one-time Pro unlock",
+      "intro": "MocapDial is motion capture from an ordinary video, right on your Mac. Drop in a clip of a person, watch a 3D skeleton follow the movement, and export it as BVH or FBX for Blender. No suit, no markers, no account, and the video never leaves your computer.",
+      "features": [
+        {
+          "title": "Any video, no suit",
+          "text": "An MP4 or MOV with one person and the whole body in frame is enough. Pick the part of the clip you need, and MocapDial builds the skeleton."
+        },
+        {
+          "title": "Clean motion, steady feet",
+          "text": "Smoothing that keeps fast moves sharp, bone lengths that never stretch, and feet that stay planted instead of skating."
+        },
+        {
+          "title": "BVH or FBX for Blender",
+          "text": "Export the motion and open it with Blender's standard importer. A short built-in guide shows how to move it onto your own character."
+        },
+        {
+          "title": "Everything stays on your Mac",
+          "text": "MocapDial has no network access at all. It runs on the Mac's GPU, and on a MacBook Air M2 tracking takes about as long as the clip."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I turn a video into an animation for Blender?",
+          "a": "Yes. Track the video in MocapDial, export BVH or FBX, and import the file into Blender with its standard importer. You get an armature that moves like the person in the video."
+        },
+        {
+          "q": "Is MocapDial free?",
+          "a": "Tracking and preview are free for the whole clip, and you can export the first 5 seconds to test the result. Full-length export is a one-time Pro purchase. No subscription."
+        },
+        {
+          "q": "Does it work offline?",
+          "a": "Yes. Everything is processed on your Mac, and MocapDial has no network access, so the video cannot be uploaded anywhere."
+        },
+        {
+          "q": "Which Macs does it run on?",
+          "a": "Macs with Apple silicon, on macOS 14 or later."
+        },
+        {
+          "q": "Does it capture faces or fingers?",
+          "a": "No. This version captures body motion of one person per clip, without facial capture or finger animation."
+        }
+      ]
+    },
+    "de": {
+      "name": "MocapDial: AI Motion Capture",
+      "subtitle": "",
+      "tagline": "Aus einem Video wird 3D-Animation für Blender",
+      "priceLabel": "Tracking und Vorschau gratis, Pro einmalig",
+      "intro": "MocapDial ist Motion Capture aus einem ganz normalen Video, direkt auf dem Mac. Zieh einen Clip mit einer Person hinein, sieh zu, wie ein 3D-Skelett der Bewegung folgt, und exportiere sie als BVH oder FBX für Blender. Kein Anzug, keine Marker, kein Konto, und das Video verlässt deinen Rechner nie.",
+      "features": [
+        {
+          "title": "Jedes Video, kein Anzug",
+          "text": "Ein MP4 oder MOV mit einer Person, ganz im Bild, reicht. Wähl den Teil des Clips, den du brauchst, und MocapDial baut das Skelett."
+        },
+        {
+          "title": "Saubere Bewegung, feste Füße",
+          "text": "Glättung, die schnelle Bewegungen scharf lässt, Knochen, die sich nie dehnen, und Füße, die stehen bleiben, statt zu rutschen."
+        },
+        {
+          "title": "BVH oder FBX für Blender",
+          "text": "Exportiere die Bewegung und öffne sie mit dem normalen Import von Blender. Eine kurze Anleitung in der App zeigt, wie du sie auf deine eigene Figur überträgst."
+        },
+        {
+          "title": "Alles bleibt auf deinem Mac",
+          "text": "MocapDial hat überhaupt keinen Netzwerkzugriff. Es rechnet auf der GPU des Mac, auf einem MacBook Air M2 dauert das Tracking etwa so lange wie der Clip."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann ich aus einem Video eine Animation für Blender machen?",
+          "a": "Ja. Tracke das Video in MocapDial, exportiere BVH oder FBX und importiere die Datei mit dem normalen Import in Blender. Du bekommst ein Skelett, das sich bewegt wie die Person im Video."
+        },
+        {
+          "q": "Ist MocapDial kostenlos?",
+          "a": "Tracking und Vorschau sind für den ganzen Clip gratis, und die ersten 5 Sekunden kannst du zum Testen exportieren. Der Export in voller Länge ist ein einmaliger Pro-Kauf. Kein Abo."
+        },
+        {
+          "q": "Funktioniert es offline?",
+          "a": "Ja. Alles läuft auf deinem Mac, und MocapDial hat keinen Netzwerkzugriff, das Video kann also nirgendwo hochgeladen werden."
+        },
+        {
+          "q": "Auf welchen Macs läuft es?",
+          "a": "Auf Macs mit Apple Silicon ab macOS 14."
+        },
+        {
+          "q": "Erfasst es Gesicht oder Finger?",
+          "a": "Nein. Diese Version erfasst die Körperbewegung einer Person pro Clip, ohne Gesicht und ohne Finger. Die App ist derzeit nur auf Englisch."
+        }
+      ]
+    }
   }
 ]

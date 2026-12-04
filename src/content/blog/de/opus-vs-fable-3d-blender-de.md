@@ -2,6 +2,7 @@
 title: 'Opus 5.5 gegen Fable 5.2 in 3D: ein Horror-Monster in Blender'
 description: 'Claude Opus 5.5 und Fable 5.2 haben dasselbe 3D-Monster in Blender modelliert. Eines machte Röhren und ein Ei, das andere ein spielfertiges Modell.'
 date: 2026-11-27
+updated: 2026-12-04
 lang: de
 translationOf: opus-vs-fable-3d-blender
 cover: monster
@@ -125,6 +126,8 @@ Die ehrliche Lehre ist also nicht „Opus kann kein 3D“. Sondern das:
 4. Lass das Modell seine eigene Arbeit rendern und ansehen. Die besten Korrekturen kamen genau daher.
 
 Für mich ist das Ergebnis einfach: ein 3D-Monster für mein Spiel, aus einem Prompt, in unter einer Stunde, ohne dass ich Blender kann. Vor einem Jahr wäre das eine Woche Arbeit für einen 3D-Künstler gewesen.
+
+Noch ein Hinweis. Fable hat diese Animationen von Hand gemacht, im Code. Wer stattdessen die Bewegung eines echten Menschen braucht: Dafür habe ich eine Mac-App gebaut. [MocapDial](/de/apps/mocapdial/) macht aus einem ganz normalen Video eine 3D-Skelettanimation, die du als BVH oder FBX in Blender öffnest.
 
 ## Fragen, die gestellt werden
 

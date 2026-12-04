@@ -8,8 +8,10 @@ import { t } from '../i18n/ui';
 interface Props {
   app: App;
   lang: Locale;
+  /* A card across a whole grid row, for the newest app (see AppGrid). */
+  wide?: boolean;
 }
-const { app, lang }: Props = Astro.props;
+const { app, lang, wide = false }: Props = Astro.props;
 const ui = t(lang);
 const icons = import.meta.glob<{ default: ImageMetadata }>('../assets/apps/*/icon.png', { eager: true });
 const iconModule = icons[`../assets/apps/${app.slug}/icon.png`];
@@ -18,10 +20,11 @@ const icon = iconModule.default;
 const c = app[lang];
 ---
 
-<a class="ac" href={localePath(lang, pagePath(app))} style={`--accent:${app.accent}`}>
+<a class:list={['ac', { 'ac--wide': wide }]} href={localePath(lang, pagePath(app))} style={`--accent:${app.accent}`}>
   <span class="ac__iconwrap" transition:name={`app-icon-${app.slug}`}>
     <Image src={icon} alt="" width={128} height={128} densities={[1, 2]} class="ac__icon" />
   </span>
+  {wide && <span class="ac__new">{lang === 'de' ? 'Neu' : 'New'}</span>}
   <span class="ac__name" transition:name={`app-name-${app.slug}`}>{c.name}</span>
   <span class="ac__tag">{c.tagline}</span>
   <span class="ac__meta">
@@ -94,6 +97,38 @@ const c = app[lang];
     gap: 0.5rem;
     align-items: center;
     flex-wrap: wrap;
+  }
+  /* Wide card: icon on the left, text on the right, a small "New" label. */
+  .ac--wide {
+    grid-template-columns: auto 1fr;
+    column-gap: 1.25rem;
+    align-items: center;
+    align-content: center;
+  }
+  .ac--wide .ac__iconwrap {
+    grid-row: 1 / span 4;
+    width: 80px;
+    height: 80px;
+    margin: 0;
+  }
+  .ac--wide .ac__icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 18px;
+  }
+  .ac--wide .ac__name {
+    font-size: 1.15rem;
+  }
+  .ac__new {
+    justify-self: start;
+    font-size: 0.75rem;
+    font-weight: 650;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: color-mix(in srgb, var(--accent) 28%, transparent);
+    border-radius: 999px;
+    padding: 0.1rem 0.55rem;
   }
   .ac__badge {
     border: 1px solid var(--rule);

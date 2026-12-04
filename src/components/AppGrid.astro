@@ -11,15 +11,27 @@ interface Props {
 const { apps, lang }: Props = Astro.props;
 
 /* Rows are always full. Up to five apps sit in one row; larger sets use the
-   widest of 3, 5 or 4 columns that divides the count. On tablets the grid has
-   two columns, and an odd last card spans both. */
-const n = apps.length;
+   widest of 3, 5 or 4 columns that divides the count. When none divides it
+   (11, 13, ...), the newest app gets a wide card across the whole first row
+   and the rest fill full rows below. On tablets the grid has two columns,
+   and an odd last card spans both. */
+const fits = (k: number) => k <= 5 || k % 3 === 0 || k % 5 === 0 || k % 4 === 0;
+const featured = fits(apps.length) ? undefined : apps.reduce((a, b) => (b.order > a.order ? b : a));
+const rest = featured ? apps.filter((a) => a !== featured) : apps;
+const n = rest.length;
 const cols = n <= 5 ? n : n % 3 === 0 ? 3 : n % 5 === 0 ? 5 : n % 4 === 0 ? 4 : 3;
 ---
 
 <div class:list={['ag', { 'ag--odd': n % 2 === 1 }]} style={`--cols:${cols}`}>
   {
-    apps.map((app, i) => (
+    featured && (
+      <Reveal class="ag__wide">
+        <AppCard app={featured} lang={lang} wide />
+      </Reveal>
+    )
+  }
+  {
+    rest.map((app, i) => (
       <Reveal delay={i % 4}>
         <AppCard app={app} lang={lang} />
       </Reveal>
@@ -37,6 +49,9 @@ const cols = n <= 5 ? n : n % 3 === 0 ? 3 : n % 5 === 0 ? 5 : n % 4 === 0 ? 4 : 
   }
   .ag > :global(.reveal) {
     display: grid;
+  }
+  .ag > :global(.ag__wide) {
+    grid-column: 1 / -1;
   }
   @media (max-width: 900px) {
     .ag {

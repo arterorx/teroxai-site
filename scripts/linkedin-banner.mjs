@@ -1,5 +1,5 @@
 /* LinkedIn profile banner, 1584×396. Counts and icons come from apps.json:
-   apps first, then games, in two full rows on the right. Keep x < 700 empty
+   apps first, then games, in full rows (two, or three when the count is odd) on the right. Keep x < 700 empty
    below y = 230: in the small profile card the photo covers that area. Run: node scripts/linkedin-banner.mjs */
 import sharp from 'sharp';
 import { readFile } from 'node:fs/promises';
@@ -13,10 +13,14 @@ const games = all.filter((a) => a.kind === 'game');
 const list = [...apps, ...games];
 
 const W = 1584, H = 396;
-const LEFT = 420, RIGHT = 1504, TOP = 168, GAP = 18, ROW = 98, size = 72;
+const LEFT = 420, RIGHT = 1504, TOP = 160, GAP = 16;
 const SANS = 'Helvetica Neue, Helvetica, Arial, sans-serif';
-if (list.length % 2) throw new Error(`${list.length} icons do not fill two rows`);
-const cols = list.length / 2;
+/* Two full rows when the count is even, three when it divides by 3. */
+const rows = list.length % 2 === 0 ? 2 : list.length % 3 === 0 ? 3 : 0;
+if (!rows) throw new Error(`${list.length} icons do not fill full rows`);
+const size = rows === 2 ? 72 : 52;
+const ROW = size + 22;
+const cols = list.length / rows;
 const startX = RIGHT - cols * size - (cols - 1) * GAP;
 if (startX < 700) throw new Error('icons would run under the profile photo');
 const xOf = (i) => startX + (i % cols) * (size + GAP);

@@ -7,7 +7,10 @@ export const GITHUB_URL = 'https://github.com/arterorx';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/armen-ter-oganezov/';
 /** The developer page in the App Store, listing every app. */
 export const DEVELOPER_URL = 'https://apps.apple.com/developer/armen-ter-oganezov/id1723150483';
-export const SAME_AS = [GITHUB_URL, LINKEDIN_URL, DEVELOPER_URL];
+/** Profiles that are only listed in structured data, not shown as icons yet. */
+export const HUGGINGFACE_URL = 'https://huggingface.co/teroxai';
+export const X_URL = 'https://x.com/teroxai_com';
+export const SAME_AS = [GITHUB_URL, LINKEDIN_URL, DEVELOPER_URL, HUGGINGFACE_URL, X_URL];
 export type SocialIcon = 'github' | 'linkedin' | 'apple' | 'mail';
 /** Social links for the footer, home and about pages, rendered by SocialLinks.astro. Empty URLs drop out. */
 export const SOCIALS: { href: string; label: string; icon: SocialIcon }[] = (

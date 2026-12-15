@@ -156,7 +156,11 @@ const robloxVisual = `
 const monsterVisual = `
   <text x="760" y="118" font-family="${SANS}" font-size="20" fill="#9a9aa2">ONE PROMPT, 45 MINUTES</text>`;
 
+const mocapVisual = `
+  <text x="760" y="118" font-family="${SANS}" font-size="20" fill="#9a9aa2">VIDEO IN, ANIMATION OUT</text>`;
+
 const covers = [
+  { id: 'mocapdial', kicker: 'BUILDING A MAC APP', title: ['A motion capture', 'app for Blender', 'in five days'], visual: mocapVisual, image: { file: 'scripts/cover-assets/mocapdial.jpg', size: 330, left: 760, top: 140 } },
   { id: 'monster', kicker: 'OPUS 5.5 VS FABLE 5.2', title: ['One horror monster', 'in 3D: Opus 5.5', 'vs Fable 5.2'], visual: monsterVisual, image: { file: 'scripts/cover-assets/monster.jpg', size: 330, left: 760, top: 140 } },
   { id: 'roblox', kicker: 'ROBLOX, 2026', title: ['How I made a', 'Roblox game with AI', 'in two days'], visual: robloxVisual, image: { file: 'scripts/cover-assets/roblox-icon.png', size: 230, left: 800, top: 150 } },
   { id: 'mac-sleep-timer', kicker: 'MY FIRST APP', title: ['No sleep timer on', 'my Mac, so I', 'built one'], visual: sleepVisual },

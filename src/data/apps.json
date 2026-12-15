@@ -1565,7 +1565,7 @@
     "store": {
       "rating": null,
       "ratingCount": 0,
-      "version": "1.0",
+      "version": "1.1",
       "price": 0,
       "currency": "USD",
       "fetchedAt": "2026-12-04"
@@ -1588,7 +1588,7 @@
         },
         {
           "title": "BVH or FBX for Blender",
-          "text": "Export the motion and open it with Blender's standard importer. A short built-in guide shows how to move it onto your own character."
+          "text": "Export the motion and open it with Blender's standard importer. My free Blender add-on, MocapDial Retarget, moves it onto your own character."
         },
         {
           "title": "Everything stays on your Mac",
@@ -1602,7 +1602,7 @@
         },
         {
           "q": "Is MocapDial free?",
-          "a": "Tracking and preview are free for the whole clip, and you can export the first 5 seconds to test the result. Full-length export is a one-time Pro purchase. No subscription."
+          "a": "Tracking and preview are free for the whole clip, and three trial exports of the first 5 seconds let you test the result in your own scene. Full-length export is a one-time Pro purchase. No subscription."
         },
         {
           "q": "Does it work offline?",
@@ -1614,7 +1614,7 @@
         },
         {
           "q": "Does it capture faces or fingers?",
-          "a": "No. This version captures body motion of one person per clip, without facial capture or finger animation."
+          "a": "No. MocapDial captures body motion, without facial capture or finger animation. Two people in one clip work as a beta."
         }
       ]
     },
@@ -1635,7 +1635,7 @@
         },
         {
           "title": "BVH oder FBX für Blender",
-          "text": "Exportiere die Bewegung und öffne sie mit dem normalen Import von Blender. Eine kurze Anleitung in der App zeigt, wie du sie auf deine eigene Figur überträgst."
+          "text": "Exportiere die Bewegung und öffne sie mit dem normalen Import von Blender. Mein kostenloses Blender-Add-on MocapDial Retarget überträgt sie auf deine eigene Figur."
         },
         {
           "title": "Alles bleibt auf deinem Mac",
@@ -1649,7 +1649,7 @@
         },
         {
           "q": "Ist MocapDial kostenlos?",
-          "a": "Tracking und Vorschau sind für den ganzen Clip gratis, und die ersten 5 Sekunden kannst du zum Testen exportieren. Der Export in voller Länge ist ein einmaliger Pro-Kauf. Kein Abo."
+          "a": "Tracking und Vorschau sind für den ganzen Clip gratis, und mit drei Probe-Exporten der ersten 5 Sekunden testest du das Ergebnis in deiner eigenen Szene. Der Export in voller Länge ist ein einmaliger Pro-Kauf. Kein Abo."
         },
         {
           "q": "Funktioniert es offline?",
@@ -1661,7 +1661,7 @@
         },
         {
           "q": "Erfasst es Gesicht oder Finger?",
-          "a": "Nein. Diese Version erfasst die Körperbewegung einer Person pro Clip, ohne Gesicht und ohne Finger. Die App ist derzeit nur auf Englisch."
+          "a": "Nein. MocapDial erfasst die Körperbewegung, ohne Gesicht und ohne Finger. Zwei Personen in einem Clip gehen als Beta. Die App ist derzeit nur auf Englisch."
         }
       ]
     }

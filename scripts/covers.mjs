@@ -159,7 +159,23 @@ const monsterVisual = `
 const mocapVisual = `
   <text x="760" y="118" font-family="${SANS}" font-size="20" fill="#9a9aa2">VIDEO IN, ANIMATION OUT</text>`;
 
+/* Rattle: a contract, two attempts, one refused and one accepted. */
+const rattleVisual = `
+  <g transform="translate(760,120)">
+    <text x="0" y="0" font-family="${SANS}" font-size="20" fill="#9a9aa2">ONE CONTRACT, TWO ATTEMPTS</text>
+    <rect x="0" y="28" width="360" height="104" rx="16" fill="#1c1c22" stroke="#33333b" stroke-width="2"/>
+    <text x="22" y="72" font-family="Menlo, monospace" font-size="21" fill="#c9c9d1">ensures {</text>
+    <text x="22" y="106" font-family="Menlo, monospace" font-size="21" fill="#fff">  one month later }</text>
+    <rect x="0" y="156" width="360" height="84" rx="16" fill="#3a1f1f" stroke="#c0564f" stroke-width="2"/>
+    <text x="22" y="207" font-family="${SANS}" font-size="26" fill="#fff">plus 30 days</text>
+    <path d="M304 186 l24 24 m0 -24 l-24 24" stroke="#e0685f" stroke-width="5" stroke-linecap="round"/>
+    <rect x="0" y="260" width="360" height="84" rx="16" fill="#1d3226" stroke="#4fae76" stroke-width="2"/>
+    <text x="22" y="311" font-family="${SANS}" font-size="26" fill="#fff">same day next month</text>
+    <path d="M304 302 l10 12 l18 -24" fill="none" stroke="#6fd396" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>`;
+
 const covers = [
+  { id: 'rattle', kicker: 'A NEW LANGUAGE BY ANTHROPIC', title: ['Rattle, explained', 'for people who', 'ship with AI'], visual: rattleVisual },
   { id: 'mocapdial', kicker: 'BUILDING A MAC APP', title: ['A motion capture', 'app for Blender', 'in five days'], visual: mocapVisual, image: { file: 'scripts/cover-assets/mocapdial.jpg', size: 330, left: 760, top: 140 } },
   { id: 'monster', kicker: 'OPUS 5.5 VS FABLE 5.2', title: ['One horror monster', 'in 3D: Opus 5.5', 'vs Fable 5.2'], visual: monsterVisual, image: { file: 'scripts/cover-assets/monster.jpg', size: 330, left: 760, top: 140 } },
   { id: 'roblox', kicker: 'ROBLOX, 2026', title: ['How I made a', 'Roblox game with AI', 'in two days'], visual: robloxVisual, image: { file: 'scripts/cover-assets/roblox-icon.png', size: 230, left: 800, top: 150 } },

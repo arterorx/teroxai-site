@@ -150,7 +150,7 @@
     "store": {
       "rating": null,
       "ratingCount": 0,
-      "version": "1.0.2",
+      "version": "1.2.2",
       "price": 0,
       "currency": "USD",
       "fetchedAt": "2026-10-03"
@@ -187,7 +187,7 @@
         },
         {
           "q": "Which webcams work?",
-          "a": "Any standard USB video camera, the UVC kind: Logitech C920, C922 and Brio, Elgato Facecam, Razer Kiyo, Anker, NexiGo, and the no-name camera on your monitor. The controls show the ranges your camera reports about itself, in kelvins and fractions of a second."
+          "a": "Any standard USB video camera, the UVC kind: Logitech C920, C922 and Brio, Elgato Facecam, Razer Kiyo, Anker, NexiGo, and the no-name camera on your monitor. The controls show the ranges your camera reports about itself, in kelvins and fractions of a second. Red Balance and Blue Balance appear on cameras that support them."
         },
         {
           "q": "Does it change the picture in Zoom, Teams and Google Meet?",
@@ -230,7 +230,7 @@
         },
         {
           "q": "Welche Webcams gehen?",
-          "a": "Jede normale USB-Videokamera nach UVC-Standard: Logitech C920, C922 und Brio, Elgato Facecam, Razer Kiyo, Anker, NexiGo und die namenlose Kamera am Monitor. Die Regler zeigen die Bereiche, die deine Kamera selbst meldet, in Kelvin und Bruchteilen einer Sekunde."
+          "a": "Jede normale USB-Videokamera nach UVC-Standard: Logitech C920, C922 und Brio, Elgato Facecam, Razer Kiyo, Anker, NexiGo und die namenlose Kamera am Monitor. Die Regler zeigen die Bereiche, die deine Kamera selbst meldet, in Kelvin und Bruchteilen einer Sekunde. Red Balance und Blue Balance erscheinen bei Kameras, die das unterstützen."
         },
         {
           "q": "Ändert sich das Bild auch in Zoom, Teams und Google Meet?",
@@ -1588,7 +1588,7 @@
         },
         {
           "title": "BVH or FBX for Blender",
-          "text": "Export the motion and open it with Blender's standard importer. My free Blender add-on, MocapDial Retarget, moves it onto your own character."
+          "text": "Export the motion and open it with Blender's standard importer. My free Blender add-on, MocapDial Retarget, moves it onto your own character. It takes Mixamo skeletons too."
         },
         {
           "title": "Everything stays on your Mac",
@@ -1635,7 +1635,7 @@
         },
         {
           "title": "BVH oder FBX für Blender",
-          "text": "Exportiere die Bewegung und öffne sie mit dem normalen Import von Blender. Mein kostenloses Blender-Add-on MocapDial Retarget überträgt sie auf deine eigene Figur."
+          "text": "Exportiere die Bewegung und öffne sie mit dem normalen Import von Blender. Mein kostenloses Blender-Add-on MocapDial Retarget überträgt sie auf deine eigene Figur, auch von Mixamo-Skeletten."
         },
         {
           "title": "Alles bleibt auf deinem Mac",

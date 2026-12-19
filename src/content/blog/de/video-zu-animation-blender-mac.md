@@ -2,6 +2,7 @@
 title: 'Motion Capture für Blender: meine Mac-App in fünf Tagen'
 description: 'Mein Spiel brauchte Animationen, also baute ich MocapDial: Die Mac-App macht aus einem Video BVH oder FBX für Blender. Modelle, Lizenzen, Zahlen.'
 date: 2026-12-13
+updated: 2026-12-19
 lang: de
 translationOf: video-to-animation-blender-mac
 cover: mocapdial
@@ -61,7 +62,7 @@ Die ausführliche Anleitung mit Bildern steht auf der Website der App, auf Engli
 2. **Das Video in MocapDial ziehen**, den gewünschten Teil wählen und auf Track Motion drücken.
 3. **Das Ergebnis prüfen.** Video und Skelett laufen nebeneinander, und die 3D-Ansicht lässt sich drehen, um die Bewegung von jeder Seite zu sehen.
 4. **BVH oder FBX exportieren** und in Blender mit dem normalen Import öffnen.
-5. **Die Bewegung auf die eigene Figur übertragen**, mit [MocapDial Retarget](https://mocapdial.app/blender-retarget-addon/), einem kostenlosen Blender-Add-on, das ich dafür gebaut habe.
+5. **Die Bewegung auf die eigene Figur übertragen**, mit [MocapDial Retarget](https://mocapdial.app/blender-retarget-addon/), einem kostenlosen Blender-Add-on, das ich dafür gebaut habe. Es nimmt auch Mixamo-Skelette und andere BVH- und FBX-Dateien, und der [Quellcode liegt auf GitHub](https://github.com/arterorx/mocapdial-retarget).
 
 ![Das Adjust-Fenster in MocapDial mit Glättung, festen Füßen, dem Entfernen plötzlicher Sprünge, Bewegung auf der Stelle und Knochennamen für MocapDial oder Mixamo](../../../assets/blog/mocapdial/adjust.jpg)
 

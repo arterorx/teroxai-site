@@ -2,6 +2,7 @@
 title: 'I built a motion capture app for Blender in five days'
 description: 'My game needed character animations, so I built MocapDial: a Mac app that turns an ordinary video into BVH or FBX for Blender. Models, licences, numbers.'
 date: 2026-12-13
+updated: 2026-12-19
 lang: en
 translationOf: video-zu-animation-blender-mac
 cover: mocapdial
@@ -61,7 +62,7 @@ The full guide with screenshots is on the app's own site: [how to turn a video i
 2. **Drop the video into MocapDial**, pick the part you need and press Track Motion.
 3. **Check the result.** The video and the skeleton play side by side, and you can turn the 3D view to see the motion from any side.
 4. **Export BVH or FBX** and import it in Blender with the standard importer.
-5. **Move the motion onto your own character** with [MocapDial Retarget](https://mocapdial.app/blender-retarget-addon/), a free Blender add-on I made for this.
+5. **Move the motion onto your own character** with [MocapDial Retarget](https://mocapdial.app/blender-retarget-addon/), a free Blender add-on I made for this. It also takes Mixamo skeletons and other BVH and FBX files, and the [source code is on GitHub](https://github.com/arterorx/mocapdial-retarget).
 
 ![The Adjust panel in MocapDial with smoothing, keep feet planted, remove sudden jumps, stay in place, and bone names for MocapDial or Mixamo](../../../assets/blog/mocapdial/adjust.jpg)
 

@@ -174,7 +174,12 @@ const rattleVisual = `
     <path d="M304 302 l10 12 l18 -24" fill="none" stroke="#6fd396" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>`;
 
+/* Opus 5.6 monster: the face render as an image overlay, see `image` below. */
+const opus56Visual = `
+  <text x="760" y="118" font-family="${SANS}" font-size="20" fill="#9a9aa2">SAME PROMPT, ABOUT 50 MINUTES</text>`;
+
 const covers = [
+  { id: 'opus-5-6', kicker: 'OPUS 5.6 VS FABLE 5.2', title: ['Opus 5.6 vs', 'Fable 5.2: the same', 'monster in 3D'], visual: opus56Visual, image: { file: 'scripts/cover-assets/opus-5-6.jpg', size: 330, left: 760, top: 140 } },
   { id: 'rattle', kicker: 'A NEW LANGUAGE BY ANTHROPIC', title: ['Rattle, explained', 'for people who', 'ship with AI'], visual: rattleVisual },
   { id: 'mocapdial', kicker: 'BUILDING A MAC APP', title: ['A motion capture', 'app for Blender', 'in five days'], visual: mocapVisual, image: { file: 'scripts/cover-assets/mocapdial.jpg', size: 330, left: 760, top: 140 } },
   { id: 'monster', kicker: 'OPUS 5.5 VS FABLE 5.2', title: ['One horror monster', 'in 3D: Opus 5.5', 'vs Fable 5.2'], visual: monsterVisual, image: { file: 'scripts/cover-assets/monster.jpg', size: 330, left: 760, top: 140 } },

@@ -2,11 +2,13 @@
 title: 'Opus 5.5 gegen Fable 5.2 in 3D: ein Horror-Monster in Blender'
 description: 'Claude Opus 5.5 und Fable 5.2 haben dasselbe 3D-Monster in Blender modelliert. Eines machte Röhren und ein Ei, das andere ein spielfertiges Modell.'
 date: 2026-11-27
-updated: 2026-12-04
+updated: 2026-12-21
 lang: de
 translationOf: opus-vs-fable-3d-blender
 cover: monster
 ---
+
+*Nachtrag, 21. Dezember 2026: Ich habe denselben Test mit dem neuen Opus 5.6 wiederholt, mit genau dem Prompt, den Fable bekam. [Hier ist das Ergebnis](/de/blog/opus-5-6-vs-fable-3d-blender-de/).*
 
 Ich mache ein Horrorspiel, und es brauchte ein Monster. Keinen Platzhalter, sondern ein echtes 3D-Modell mit Skelett und Animationen. Ich modelliere selbst nicht in Blender, also habe ich die Aufgabe einer KI gegeben: zuerst Claude Opus 5.5, dann Claude Fable 5.2.
 

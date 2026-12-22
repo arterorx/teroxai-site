@@ -2,6 +2,7 @@
 title: 'Opus 5.6 gegen Fable 5.2 in Blender: dasselbe Monster, derselbe Prompt'
 description: 'Claude Opus 5.6 ist heute erschienen. Ich habe ihm den Monster-Prompt gegeben, den Fable 5.2 vor einem Monat bekam. Ergebnis, Zahlen, Schwächen.'
 date: 2026-12-21
+updated: 2026-12-22
 lang: de
 translationOf: opus-5-6-vs-fable-3d-blender
 cover: opus-5-6
@@ -21,7 +22,7 @@ Opus 5.5 ist nicht Teil des fairen Rennens. Es bekam vor einem Monat nur einen S
 
 ## Das Ergebnis
 
-Nach etwa 50 Minuten war ein fertiges Modell da, mit Texturen, Skelett und neun Animationen. Fable brauchte etwa 45 Minuten, die Zeit ist also fast gleich.
+Nach 31 Minuten war ein fertiges Modell da, mit Texturen, Skelett und neun Animationen. Fable brauchte etwa 45 Minuten. (In einer früheren Version dieses Artikels standen für Opus 5.6 50 Minuten. Das Sitzungsprotokoll zeigt 31.)
 
 ![Die drei Gesichter aus der Nähe: Opus 5.5 mit weißen Kugeln als Augen, Fable 5.2 mit feuchter Haut und langen Reißzähnen, Opus 5.6 mit einem schädelartigen Gesicht, leuchtenden Augen und zwei Reihen Zähnen](../../../assets/blog/opus-5-6-monster/three-faces.jpg)
 
@@ -64,7 +65,7 @@ Fable hat sechs Animationen gemacht. Opus 5.6 hat neun gemacht: Stehen, Gehen, R
 
 | | Fable 5.2 | Opus 5.6 |
 |---|---|---|
-| Zeit | etwa 45 Minuten | etwa 50 Minuten |
+| Zeit | etwa 45 Minuten | 31 Minuten |
 | Dreiecke im Spielmodell | 34.638 | 60.852 |
 | Knochen | 40 | 87 |
 | Animationen | 6 | 9 |
@@ -109,7 +110,7 @@ Fast. Mit demselben Prompt und denselben Bildern hat Opus 5.6 ein Modell derselb
 
 ### Wie lange hat Opus 5.6 für ein 3D-Modell gebraucht?
 
-Etwa 50 Minuten vom Prompt bis zum fertigen Modell mit Texturen, Skelett und neun Animationen.
+31 Minuten vom Prompt bis zum fertigen Modell mit Texturen, Skelett und neun Animationen.
 
 ### Kann Claude eine spielfertige 3D-Figur bauen?
 
